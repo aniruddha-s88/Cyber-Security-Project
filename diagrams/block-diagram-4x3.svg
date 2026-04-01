@@ -1,0 +1,36 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <style>
+      .title { font: 700 22px Arial; fill: #1c1c1c; }
+      .label { font: 600 16px Arial; fill: #1c1c1c; }
+      .small { font: 14px Arial; fill: #1c1c1c; }
+      .box { fill: #f4f7ff; stroke: #3c5aa6; stroke-width: 2; }
+      .arrow { stroke: #3c5aa6; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#3c5aa6" />
+    </marker>
+  </defs>
+
+  <text x="20" y="34" class="title">CyberIDS 4:3 Block Diagram</text>
+
+  <rect x="60" y="90" width="240" height="140" rx="10" class="box" />
+  <text x="90" y="130" class="label">Admin UI</text>
+  <text x="90" y="155" class="small">Dashboard</text>
+  <text x="90" y="175" class="small">Analytics</text>
+  <text x="90" y="195" class="small">Blocked IPs</text>
+
+  <rect x="460" y="90" width="260" height="140" rx="10" class="box" />
+  <text x="490" y="130" class="label">FastAPI Services</text>
+  <text x="490" y="155" class="small">JWT Auth</text>
+  <text x="490" y="175" class="small">Detection + Logging</text>
+  <text x="490" y="195" class="small">Analytics Aggregation</text>
+
+  <rect x="260" y="320" width="280" height="140" rx="10" class="box" />
+  <text x="290" y="360" class="label">Data Layer</text>
+  <text x="290" y="385" class="small">SQLite (Threat Logs)</text>
+
+  <path d="M300 160 L460 160" class="arrow" />
+  <path d="M590 230 L400 320" class="arrow" />
+  <path d="M400 320 L220 230" class="arrow" />
+</svg>

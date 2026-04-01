@@ -1,0 +1,40 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <defs>
+    <style>
+      .title { font: 700 24px Arial; fill: #0a2a43; }
+      .label { font: 600 16px Arial; fill: #0a2a43; }
+      .small { font: 14px Arial; fill: #0a2a43; }
+      .box { fill: #eaf6ff; stroke: #1b6ca8; stroke-width: 2; }
+      .db { fill: #fff3cd; stroke: #b26a00; stroke-width: 2; }
+      .arrow { stroke: #1b6ca8; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#1b6ca8" />
+    </marker>
+  </defs>
+
+  <text x="24" y="36" class="title">CyberIDS Main System Diagram</text>
+
+  <rect x="40" y="120" width="220" height="90" rx="10" class="box" />
+  <text x="60" y="155" class="label">Attacker / User</text>
+  <text x="60" y="178" class="small">Terminal Traffic</text>
+
+  <rect x="340" y="90" width="240" height="150" rx="12" class="box" />
+  <text x="360" y="130" class="label">FastAPI Backend</text>
+  <text x="360" y="154" class="small">Detection + Auth</text>
+  <text x="360" y="176" class="small">Threat Logging</text>
+
+  <rect x="660" y="120" width="200" height="90" rx="10" class="db" />
+  <text x="690" y="155" class="label">SQLite DB</text>
+  <text x="690" y="178" class="small">Threat Logs</text>
+
+  <rect x="340" y="300" width="240" height="120" rx="12" class="box" />
+  <text x="360" y="340" class="label">Admin Panel</text>
+  <text x="360" y="364" class="small">Analytics + Block IP</text>
+
+  <path d="M260 165 L340 165" class="arrow" />
+  <path d="M580 165 L660 165" class="arrow" />
+  <path d="M460 240 L460 300" class="arrow" />
+  <path d="M660 185 L580 185" class="arrow" />
+  <path d="M340 340 L260 200" class="arrow" />
+</svg>
